@@ -1,0 +1,103 @@
+    1  man ls
+    2  ls
+    3  cd desktop
+    4  ls
+    5  cd ..
+    6  git --version
+    7  git --version
+    8  git 
+    9  git 
+   10  git --help
+   11  history -c && rm ~/.bash_history
+   12  git -version
+   13  git --version
+   14  cd git
+   15  cd Git
+   16  git config --global user.name “Viktoriia Lopadchak”
+   17  git config --global user.email “vlopadchak@gmail.com”
+   18  git clone https://github.com/vlopadchak-maker/HW_10.git
+   19  git ststus
+   20  cd HW_10
+   21  git status
+   22  git touc New.txt
+   23  touch New.txt
+   24  git stsus
+   25  git status
+   26  git add New.txt
+   27  git status
+   28  git config --global user.name "Viktoriia Lopadchak"
+   29  git config --global user.email "vlopadchak@gmail.com"
+   30  git clone https://github.com/vlopadchak-maker/HW_10.git
+   31  cd HW_10
+   32  touch text_ignore.txt
+   33  touch text_ignore.txt
+   34  echo "text_ignore.txt" >> .gitignore
+   35  echo git ststus
+   36  git status
+   37  git add .\ngit commit -m "Task 1: Add text_ignore.txt to gitignore"
+   38  git status
+   39  git rm --cached text_ignore.txt
+   40  rm text_gnore.txt "echo git ststus"
+   41  git add .gitignore\ngit commit --amend -m "Task 1: Add text_ignore.txt to gitignore (fixed)"
+   42  git status
+   43  touch main_test.txt
+   44  touch main_test.txt
+   45  git add .
+   46  git commit -m "Task 2: Add main_test.txt"
+   47  git checkout -b develop
+   48  touch develop_test.txt
+   49  git add
+   50  git add .
+   51  git commit -m "Task 3: Add develop_test.txt"
+   52  echo "just a small change" >> develop_test.txt
+   53  git status
+   54  git status
+   55  git commit -m "Task 3: Update develop_test.txt with a small change"
+   56  git checkout main
+   57  git checkout main
+   58  git merge develop
+   59  git log --oneline
+   60  git add .
+   61  git commit -m "Task 3: Update develop_test.txt with a small change"
+   62  git checkout main
+   63  git merge develop
+   64  git log --oneline
+   65  history > command_list.csv
+   66  history 0 > command_list.csv
+   67  git add .
+   68  git commit -m "Task 5: Add command_list.csv with history"
+   69  git push origin main
+   70  vlopadchak-maker
+   71  git config --global user.name "Viktoriia Lopadchak"
+   72  git config --global user.email "vlopadchak@gmail.com"
+   73  git clone https://github.com/vlopadchak-maker/-HW_10.git
+   74  touch text_ignore.txt
+   75  echo "text_ignore.txt" >> .gitignore
+   76  git status
+   77  cd HW_10
+   78  git config --global user.name "Твоє Ім'я"
+   79  git config --global user.name "Viktoriia Lopadchak"
+   80  git config --global user.email "vlopadchak@gmail.com"
+   81  git clone https://github.com/vlopadchak-maker/HW_10.git
+   82  touch text_ignore.txt
+   83  cd HW_10
+   84  echo "text_ignore.txt" >> .gitignore
+   85  git status
+   86  cd HW_10
+   87  git add .
+   88  git commit -m "Add text_ignore.txt to gitignore"
+   89  touch main_test.txt
+   90  git add .
+   91  git commit -m "Add main_test.txt"
+   92  git checkout -b develop
+   93  touch develop_test.txt
+   94  git add .
+   95  git commit -m "Add develop_test.txt"
+   96  echo "just a small change" >> develop_test.txt
+   97  git status
+   98  git add .
+   99  git commit -m "Update develop_test.txt with a small change"
+  100  git checkout main
+  101  git merge develop
+  102  git log --oneline
+  103  histori 0 > command_list.csv
